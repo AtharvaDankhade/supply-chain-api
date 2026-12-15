@@ -1,0 +1,8 @@
+.git
+.github
+.env*
+*.pem
+__pycache__
+*.md
+*.cdx.json
+test_app.py
